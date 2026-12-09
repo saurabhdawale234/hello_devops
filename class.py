@@ -1,1 +1,1 @@
-print ("this is a class file")
+print ("this is a classes file")
